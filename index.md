@@ -6,7 +6,9 @@ layout: default
 
 ## About Me :woman_student:
 
-I'm currently finishing my PhD in Natural Language Processing (NLP) at Paris Saclay University :woman_technologist:. My PhD topic is "**Natural Language Inference for clinical trials**". I'm currently finishing my third year :woman_student: and I'm open to discussing any open position in NLP. This page showcases my past and ongoing work related to NLP.
+I am a doctor in NLP and a computer science engineer, navigating between the industrial and academic worlds. I am passionate about AI and its application to practical and actionable solutions. My work has primarily focused on projects in the healthcare sector. I aim to contribute to innovation in AI by working on projects with strong ethical and societal impact.
+
+I completed my PhD in Natural Language Processing (NLP) at Paris-Saclay University, and I'm seeking new opportunities in NLP or AI-related fields. My PhD topic is "**Natural Language Inference for clinical trials**". This page showcases my past and ongoing work related to NLP.
 
 
 ### Research interests
@@ -20,7 +22,7 @@ I'm currently finishing my PhD in Natural Language Processing (NLP) at Paris Sac
 
 * Natural Language Inference for Clinical Trials
   Mathilde Aguiar, 2026
-  PhD thesis. Thesis to be defended in mid-November 2026.
+  PhD thesis. Thesis defended mid-November 2026. Manuscript available soon!
 
 * Impact de l'affinage de modèles génératifs pour l'inférence en langue naturelle appliquée aux essais cliniques : comparaison avec des approches de few-shot learning
   Lounès Kebdi, Lubin Longuépée, Mathilde Aguiar, Pierre Zweigenbaum, Nona Naderi  
